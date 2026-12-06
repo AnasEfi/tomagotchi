@@ -3,9 +3,9 @@ services:
     image: postgres:16-alpine
     restart: always
     environment:
-      POSTGRES_USER: tamagotchi
+      POSTGRES_USER: tomagotchi
       POSTGRES_PASSWORD: secretpassword
-      POSTGRES_DB: tamagotchi_db
+      POSTGRES_DB: tomagotchi_db
     ports:
       - "5432:5432"
     volumes:
